@@ -1,0 +1,52 @@
+
+.custom.position-absolute{
+    top: 48%;
+    left: 1.5%;
+    z-index: 50;
+    width: 35%;
+    box-sizing: border-box;
+    border: 2px solid rgb(3, 3, 43);
+    border-radius: 3%;
+    background-color: white;
+    height: 500%;
+    overflow-x: auto;
+    padding: 10px 15px;
+}
+.custom.position-absolute .top-select i{
+    margin-left:65% ;
+    margin-top: 0%;
+    position: absolute;
+}
+.custom.position-absolute .top-select{
+    border-bottom: 2px solid rgb(3, 3, 43);
+    padding: 5px;
+}
+.custom.position-absolute .search input{
+    border-radius: 15px;
+    padding: 5px 50px;
+    border: 1px solid rgb(230, 226, 226);
+    width: 90%;
+    margin-top: 5px;
+}
+.custom.position-absolute .search i{
+    left: 5%;
+    top: 25%;
+    color: rgb(154, 152, 152);
+}
+.custom.position-absolute .search{
+    border-bottom: 1px solid rgb(226, 224, 224);
+    padding: 5px;
+}
+.custom.position-absolute .country{
+    padding: 10px 10px;
+    display: flex;
+    position: relative;
+}
+.custom.position-absolute .country span{
+    margin-left: 10px;
+}
+.custom.position-absolute .country span.sm{
+    font-size: 12px;
+    position: absolute;
+    right: 10%;
+}
